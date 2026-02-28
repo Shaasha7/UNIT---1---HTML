@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>iFrame Embedding Demo</title>
+
+<style>
+iframe{
+    border:2px solid black;
+    margin:20px 0;
+}
+</style>
+</head>
+
+<body>
+
+<h1>iFrame Examples</h1>
+
+<!-- 1. BASIC IFRAME -->
+<h2>1. Embedding Another Website</h2>
+<iframe src="https://example.com" width="600" height="300"></iframe>
+
+
+<!-- 2. EMBEDDING GOOGLE MAP -->
+<h2>2. Embedding Google Map</h2>
+<iframe 
+src="https://www.google.com/maps?q=Puducherry&output=embed"
+width="600" 
+height="350" 
+allowfullscreen>
+</iframe>
+
+
+<!-- 3. EMBEDDING YOUTUBE VIDEO -->
+<h2>3. Embedding YouTube Video</h2>
+<iframe 
+width="600" 
+height="315" 
+src="https://www.youtube.com/embed/tgbNymZ7vqY"
+title="YouTube video"
+allowfullscreen>
+</iframe>
+
+
+<!-- 4. SECURE IFRAME -->
+<h2>4. Secure iFrame Example</h2>
+<iframe 
+src="https://example.com"
+width="600" 
+height="200"
+sandbox>
+</iframe>
+
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML5 Validation & Fieldset</title>
+</head>
+<body>
+
+<h2>Registration Form</h2>
+
+<form>
+
+    <!-- Personal Information -->
+    <fieldset>
+        <legend>Personal Information</legend>
+
+        Name:
+        <input type="text" required minlength="3" placeholder="Enter your name">
+        <br><br>
+
+        Email:
+        <input type="email" required placeholder="Enter your email">
+        <br><br>
+
+        Age:
+        <input type="number" min="18" max="60" required>
+        <br><br>
+
+        Date of Birth:
+        <input type="date" required>
+        <br><br>
+
+    </fieldset>
+
+    <br>
+
+    <!-- Account Details -->
+    <fieldset>
+        <legend>Account Details</legend>
+
+        Username:
+        <input type="text" required pattern="[A-Za-z]{5,}" placeholder="Only letters, min 5">
+        <br><br>
+
+        Password:
+        <input type="password" required minlength="6">
+        <br><br>
+
+        Phone:
+        <input type="tel" pattern="[0-9]{10}" placeholder="10 digit number" required>
+        <br><br>
+
+    </fieldset>
+
+    <br>
+
+    <input type="submit" value="Register">
+    <input type="reset" value="Clear">
+
+</form>
+
+</body>
+</html>

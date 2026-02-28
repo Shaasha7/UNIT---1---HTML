@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Accessible HTML5 Layout</title>
+
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header role="banner">
+  <h1>My Accessible Website</h1>
+  <p>Learning Semantic HTML</p>
+</header>
+
+<!-- NAVIGATION -->
+<nav role="navigation" aria-label="Main Menu">
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#articles">Articles</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- MAIN CONTENT -->
+<main role="main">
+
+  <!-- SECTION -->
+  <section id="articles" aria-labelledby="section-heading">
+    <h2 id="section-heading">Latest Articles</h2>
+
+    <!-- ARTICLE -->
+    <article aria-labelledby="article1-title">
+      <h3 id="article1-title">Why Semantic HTML Matters</h3>
+      <p>
+        Semantic HTML improves accessibility and SEO. Screen readers
+        can understand page structure better.
+      </p>
+      <img src="nature.png" alt="Beautiful nature scenery showing mountains and lake" width="300">
+    </article>
+
+    <article aria-labelledby="article2-title">
+      <h3 id="article2-title">Accessibility Basics</h3>
+      <p>
+        Use alt text for images, proper headings, and ARIA labels to help
+        assistive technologies understand your website.
+      </p>
+    </article>
+
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer role="contentinfo">
+  <p>&copy; 2026 My Website</p>
+</footer>
+
+</body>
+</html>
